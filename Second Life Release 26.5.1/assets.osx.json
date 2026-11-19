@@ -1,0 +1,10 @@
+[
+  {
+    "RelativeFileName": "https://viewer-download.secondlife.com/Viewer_26/SecondLifeViewer-osx-Portable.zip",
+    "Type": "Portable"
+  },
+  {
+    "RelativeFileName": "https://viewer-download.secondlife.com/Viewer_26/SecondLifeViewer-26.5.1-44155260796-osx-full.nupkg",
+    "Type": "Full"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "Assets": [
+    {
+      "PackageId": "SecondLifeViewer",
+      "Version": "26.5.1-44155260796",
+      "Type": "Full",
+      "FileName": "https://viewer-download.secondlife.com/Viewer_26/SecondLifeViewer-26.5.1-44155260796-osx-full.nupkg",
+      "SHA1": "114A50325D08A82289877B8138474E6B935A221C",
+      "SHA256": "35F4D8632A0E131C451F62D96A6633E68A1C93FEC3A57A3F42ACCF997228958A",
+      "Size": 401470749
+    }
+  ]
+}
