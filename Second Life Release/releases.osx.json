@@ -134,6 +134,24 @@
       "SHA1": "33F0F1BE26C77F592CFF7DCE69D47E2175E5605E",
       "SHA256": "6BCB7F849375DF301A3BC70AD5E5CBFFDD378B6197EFAF64DE081B84E527779E",
       "Size": 401459250
+    },
+    {
+      "PackageId": "SecondLifeViewer",
+      "Version": "26.5.1-44155260796",
+      "Type": "Full",
+      "FileName": "https://viewer-download.secondlife.com/Viewer_26/SecondLifeViewer-26.5.1-44155260796-osx-full.nupkg",
+      "SHA1": "114A50325D08A82289877B8138474E6B935A221C",
+      "SHA256": "35F4D8632A0E131C451F62D96A6633E68A1C93FEC3A57A3F42ACCF997228958A",
+      "Size": 401470749
+    },
+    {
+      "PackageId": "SecondLifeViewer",
+      "Version": "26.5.1-44796176794",
+      "Type": "Full",
+      "FileName": "https://viewer-download.secondlife.com/Viewer_26/SecondLifeViewer-26.5.1-44796176794-osx-full.nupkg",
+      "SHA1": "EF31077C82E7F593D19658D74788EBC0B6CE0D7E",
+      "SHA256": "79311BE5A1A7997BD0667BD64CF9B3B2ECAB4B5330E0D30BC650ACB5AE612DBD",
+      "Size": 401469464
     }
   ]
 }
