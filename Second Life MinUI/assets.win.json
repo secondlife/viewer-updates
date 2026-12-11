@@ -1,0 +1,10 @@
+[
+  {
+    "RelativeFileName": "https://secondlife-viewer-exp.s3.us-west-2.amazonaws.com/exp-minui-p1/Second_Life_26_5_5_48735016585_x86_64_Setup.exe",
+    "Type": "Installer"
+  },
+  {
+    "RelativeFileName": "https://secondlife-viewer-exp.s3.us-west-2.amazonaws.com/exp-minui-p1/SecondLifeViewer-26.5.5-48735016585-full.nupkg",
+    "Type": "Full"
+  }
+]

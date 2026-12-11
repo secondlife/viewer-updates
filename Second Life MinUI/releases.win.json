@@ -1,0 +1,13 @@
+{
+  "Assets": [
+    {
+      "PackageId": "SecondLifeViewer",
+      "Version": "26.5.5-48735016585",
+      "Type": "Full",
+      "FileName": "https://secondlife-viewer-exp.s3.us-west-2.amazonaws.com/exp-minui-p1/SecondLifeViewer-26.5.5-48735016585-full.nupkg",
+      "SHA1": "840234CD030327A300909D0010843CCC05E93452",
+      "SHA256": "B5F6B24417B374506C27AAC42959D347D6DE20D5AF242DEA4925FFD1C8C3F404",
+      "Size": 323169834
+    }
+  ]
+}
